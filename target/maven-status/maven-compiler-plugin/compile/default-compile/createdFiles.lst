@@ -1,0 +1,17 @@
+com\supermarket\repository\OrderRepository.class
+com\supermarket\SupermarketApplication.class
+com\supermarket\controller\AuthController.class
+com\supermarket\repository\UserRepository.class
+com\supermarket\repository\ProductRepository.class
+com\supermarket\repository\OrderItemRepository.class
+com\supermarket\model\User.class
+com\supermarket\controller\CartController.class
+com\supermarket\controller\HomeController.class
+com\supermarket\controller\AdminController.class
+com\supermarket\controller\CheckoutController.class
+com\supermarket\model\CartItem.class
+com\supermarket\model\Order.class
+com\supermarket\model\Product.class
+com\supermarket\model\OrderItem.class
+com\supermarket\repository\CategoryRepository.class
+com\supermarket\model\Category.class
